@@ -87,6 +87,17 @@ section{margin-bottom:88px;scroll-margin-top:32px}
 .st.done{background:var(--ok-bg);color:var(--ok-fg)}
 .st.prog{background:var(--warn-bg);color:var(--warn-fg)}
 .st.todo{background:var(--bad-bg);color:var(--bad-fg)}
+.st.dec{background:#EFEDFB;color:#5a51b0}
+
+/* Found since launch */
+.found{border:1px solid var(--border-strong);border-radius:14px;overflow:hidden;background:var(--surface);margin-top:10px}
+.found .r{display:grid;grid-template-columns:1.1fr 1.7fr 150px;gap:18px;padding:13px 20px;border-bottom:1px solid var(--border);font-size:13.5px;align-items:start}
+.found .r:last-child{border-bottom:0}
+.found .r.head{background:var(--cream-2);font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.found .task-t{font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--green);line-height:1.35}
+.found .task-n{color:var(--ink-2);line-height:1.55}
+.group-label{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);font-weight:600;margin:34px 0 0}
+.group-label span{color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0}
 .legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px;font-size:13.5px;color:var(--muted)}
 .legend span{display:flex;align-items:center;gap:8px}
 
@@ -214,7 +225,8 @@ section{margin-bottom:88px;scroll-margin-top:32px}
   .doc-title{font-size:42px}
   .brandmark{flex-direction:row;align-items:center;justify-content:space-between}
   .stats,.causes,.two{grid-template-columns:1fr 1fr}
-  .scorecard .r,.matrix .r,.rewrite .r{grid-template-columns:1fr;gap:8px}
+  .scorecard .r,.matrix .r,.rewrite .r,.found .r{grid-template-columns:1fr;gap:8px}
+  .found .r.head{display:none}
   .act{grid-template-columns:1fr;gap:10px}
   .act .idx{text-align:left}
   .act .tags{flex-direction:row;align-items:center;justify-content:flex-start}
@@ -270,6 +282,7 @@ section{margin-bottom:88px;scroll-margin-top:32px}
       <li><a href="#leftover">The leftover pages</a></li>
       <li><a href="#plan">Where each action stands</a></li>
       <li><a href="#tasklist">Track the work (checklist)</a></li>
+      <li><a href="#found">Found since the new site went live</a></li>
       <li><a href="#working">What's working, and what isn't yet</a></li>
       <li><a href="#titles">Page titles and descriptions</a></li>
       <li><a href="#performance">Speed and page weight</a></li>
@@ -294,6 +307,7 @@ section{margin-bottom:88px;scroll-margin-top:32px}
       <p><b>Here's where things stand.</b> The move off Wix took care of the biggest June items on its own. The homepage is light, the server is quick, the old "Home" link is gone and every practitioner has a profile page.</p>
       <p><b>Eight actions are in progress.</b> Most of them are already built or drafted, and go live with the next website update or after your sign-off. The biggest one is the business details Google reads. They're on every page now, but on most main pages one required line is missing, so Google skips them. That change is built and waiting to go live.</p>
       <p><b>Six actions are still to do.</b> The most important is the sign-up page. The form works for people, but its web address sends back an error code on every visit, and ad platforms and site checkers can read that as a broken page. The others are security headers, a proper file for AI tools, prices in the data Google reads, the old site map in Search Console and the Google business profile.</p>
+      <p><b>Our November check also found 34 more tasks</b> on the new site, mostly small. They're in section 05c, grouped by where the work happens. 12 of them are already built or drafted.</p>
     </div>
   </section>
 
@@ -499,7 +513,7 @@ section{margin-bottom:88px;scroll-margin-top:32px}
 
     <div class="banner">
       <b>The bigger picture</b>
-      <p>The move off Wix took care of the heaviest items: the page weight, the server speed and the old "Home" link. Most of what's in progress is already built or drafted, and goes live with the next website update or after your sign-off. Our November check also found some newer items, like making www.hellomello.com.au forward to the main address and adding share images. Those are on our working list and aren't repeated here.</p>
+      <p>The move off Wix took care of the heaviest items: the page weight, the server speed and the old "Home" link. Most of what's in progress is already built or drafted, and goes live with the next website update or after your sign-off. Our November check also found 34 newer tasks, like making www.hellomello.com.au forward to the main address and adding share images. They're listed in section 05c.</p>
     </div>
   </section>
 
@@ -552,6 +566,89 @@ section{margin-bottom:88px;scroll-margin-top:32px}
     <div class="tl-controls">
       <button type="button" id="tsResetBtn">Reset to 15 Nov status</button>
       <span class="saved">Your ticks are saved in this browser only.</span>
+    </div>
+  </section>
+
+  <!-- 05c -->
+  <section id="found">
+    <p class="sec-num">05c / Found since the new site went live</p>
+    <h2 class="sec-title">34 more tasks from our November check.</h2>
+    <p class="sec-lead">The June list was written for the Wix site. When we checked the new site on 15 November, we found more, mostly small. Here they are, grouped by where the work happens. None is live yet, but 12 are already built or drafted.</p>
+
+    <div class="legend">
+      <span><span class="st prog">Built</span> written, goes live with the next website update</span>
+      <span><span class="st prog">Drafted</span> written, waiting for your sign-off</span>
+      <span><span class="st dec">Needs your OK</span> ready to do once you say yes</span>
+      <span><span class="st todo">To do</span> not started yet</span>
+    </div>
+
+    <p class="group-label">Quick fixes in the CMS<span>: 11 tasks</span></p>
+    <div class="found">
+      <div class="r head"><div>Task</div><div>What's wrong now</div><div>Status</div></div>
+      <div class="r"><div class="task-t">"T's + C's apply" in the top bar</div><div class="task-n">Links to the www copy of the terms page, on every page.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">"T's + C's apply" in the sales banner</div><div class="task-n">Same problem, also on every page.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">"Blog" in the phone menu</div><div class="task-n">Goes to one Journal category on the www copy, instead of /blog/.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">"Book your free call" buttons</div><div class="task-n">On 4 practitioner profiles they link to the www copy of the contact page.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">Journal in the desktop menu</div><div class="task-n">The desktop menu has no link to the Journal.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">Redirects for old addresses</div><div class="task-n">14 old addresses still show "not found", including the two in section 04. The list is ready.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">Michelle's profile address</div><div class="task-n">Her page sits at /medical-team/practitioner/ instead of an address with her name.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Business name in Google's data</div><div class="task-n">Written as "hellomello", all in lower case.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">Journal categories in the site map</div><div class="task-n">The 5 category pages aren't in the site map yet.</div><div><span class="st dec">Needs your OK</span></div></div>
+      <div class="r"><div class="task-t">Menu and footer links</div><div class="task-n">They miss the final slash, so each click takes a small detour.</div><div><span class="st prog">Built</span></div></div>
+      <div class="r"><div class="task-t">www address on the Privacy page</div><div class="task-n">The Privacy page text links to the www address. It's legal copy, so it only changes with your OK.</div><div><span class="st dec">Needs your OK</span></div></div>
+    </div>
+
+    <p class="group-label">The next website update<span>: 8 tasks</span></p>
+    <div class="found">
+      <div class="r head"><div>Task</div><div>What's wrong now</div><div>Status</div></div>
+      <div class="r"><div class="task-t">www forwards to the main address</div><div class="task-n">www.hellomello.com.au shows a full second copy of the site.</div><div><span class="st prog">Built</span></div></div>
+      <div class="r"><div class="task-t">Internal links go straight to the right address</div><div class="task-n">30 internal addresses take a redirect hop on every click.</div><div><span class="st prog">Built</span></div></div>
+      <div class="r"><div class="task-t">Business details Google can read</div><div class="task-n">One required line is missing on 9 of the 10 main pages (actions 2 and 11).</div><div><span class="st prog">Built</span></div></div>
+      <div class="r"><div class="task-t">Share images for social previews</div><div class="task-n">No page has one, so shared links show no picture. Also needs the site image below.</div><div><span class="st prog">Built</span></div></div>
+      <div class="r"><div class="task-t">Titles and descriptions within Google's limits</div><div class="task-n">5 main pages and 7 profiles have descriptions over 160 characters, so Google cuts them off.</div><div><span class="st prog">Built</span></div></div>
+      <div class="r"><div class="task-t">Contact page heading</div><div class="task-n">The Contact page has no main heading.</div><div><span class="st prog">Built</span></div></div>
+      <div class="r"><div class="task-t">Articles on phones</div><div class="task-n">3 articles slide sideways on a phone because of long reference links.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Smaller tidy-ups</div><div class="task-n">The robots file, the "not found" page and the dates in the site map.</div><div><span class="st prog">Built</span></div></div>
+    </div>
+
+    <p class="group-label">Google Search Console<span>: 4 tasks</span></p>
+    <div class="found">
+      <div class="r head"><div>Task</div><div>What's wrong now</div><div>Status</div></div>
+      <div class="r"><div class="task-t">Add a Domain property</div><div class="task-n">The only property we can see covers the www address, so it misses most of the new site's data.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Submit the new site map</div><div class="task-n">Submit /sitemap.xml on the new property, and in Bing as well.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Remove the old WordPress site map</div><div class="task-n">Same as action 6 above.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Check the old addresses Google knows</div><div class="task-n">Export Google's "not found" list, so no old link that still gets visitors is missed.</div><div><span class="st todo">To do</span></div></div>
+    </div>
+
+    <p class="group-label">Titles and descriptions<span>: 4 tasks</span></p>
+    <div class="found">
+      <div class="r head"><div>Task</div><div>What's wrong now</div><div>Status</div></div>
+      <div class="r"><div class="task-t">Home description</div><div class="task-n">The homepage uses a 186-character site default instead of its own.</div><div><span class="st prog">Drafted</span></div></div>
+      <div class="r"><div class="task-t">About, Medical team, FAQ and Terms descriptions</div><div class="task-n">Too long, at 162 to 199 characters.</div><div><span class="st prog">Drafted</span></div></div>
+      <div class="r"><div class="task-t">Practitioner profile descriptions</div><div class="task-n">Empty, so Google takes a slice of the bio.</div><div><span class="st prog">Drafted</span></div></div>
+      <div class="r"><div class="task-t">Keyword page titles</div><div class="task-n">Short labels like "FAQs | Hellomello" (action 9).</div><div><span class="st prog">Drafted</span></div></div>
+    </div>
+
+    <p class="group-label">Share image, logo and icons<span>: 3 tasks</span></p>
+    <div class="found">
+      <div class="r head"><div>Task</div><div>What's wrong now</div><div>Status</div></div>
+      <div class="r"><div class="task-t">Site share image</div><div class="task-n">None is set. It needs a 1200 x 630 image that follows the brand and advertising rules.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Dark logo</div><div class="task-n">Not set in the CMS, so Google's data has no company logo.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Favicon and phone icon</div><div class="task-n">The browser icon is small (64 px), and there's no icon for phone home screens.</div><div><span class="st todo">To do</span></div></div>
+    </div>
+
+    <p class="group-label">Tracking scripts<span>: 1 task</span></p>
+    <div class="found">
+      <div class="r head"><div>Task</div><div>What's wrong now</div><div>Status</div></div>
+      <div class="r"><div class="task-t">When tracking scripts load</div><div class="task-n">Google Tag Manager, GA4, Google Ads, Meta Pixel and Clarity only load after a click, scroll or key press. Changing this changes the reported numbers, so it's a call to make with Alex.</div><div><span class="st dec">Needs a decision</span></div></div>
+    </div>
+
+    <p class="group-label">The Journal<span>: 3 tasks</span></p>
+    <div class="found">
+      <div class="r head"><div>Task</div><div>What's wrong now</div><div>Status</div></div>
+      <div class="r"><div class="task-t">Category page headings</div><div class="task-n">All 5 category pages share the Journal's main heading. Each needs its own heading and intro.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Article formatting</div><div class="task-n">Numbered lists show as bullets, and references aren't links.</div><div><span class="st todo">To do</span></div></div>
+      <div class="r"><div class="task-t">Keep the CMS out of Google</div><div class="task-n">admin.hellomello.com.au doesn't tell search engines to stay out.</div><div><span class="st todo">To do</span></div></div>
     </div>
   </section>
 
