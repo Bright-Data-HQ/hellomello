@@ -34,10 +34,10 @@
   .term{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 48px}
   .bar{display:flex;height:14px;border-radius:8px;overflow:hidden;border:1px solid var(--border-strong);margin:0 0 8px}
   .bar i{display:block;height:100%}
-  .bar .done{background:var(--green);flex: 0 0 62%}
+  .bar .done{background:var(--green);flex:0 0 72%}
   .bar .now{background:var(--terra);flex:0 0 12%}
   .bar .next{background:var(--sage);flex:1}
-  .legend{display:flex;gap:18px;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:52px}
+  .legend{display:flex;flex-wrap:wrap;gap:10px 18px;font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:52px}
   .legend span{display:flex;align-items:center;gap:6px}
   .legend b{width:9px;height:9px;border-radius:2px;display:inline-block}
   .eyebrow{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);margin:0 0 22px;display:flex;align-items:center;gap:10px}
@@ -50,7 +50,9 @@
   .tl .when{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);display:block;margin-bottom:3px}
   .tl .t{font-family:var(--font-display);font-weight:700;font-size:19px;color:var(--green);margin:0 0 4px}
   .tl .d{font-size:13.5px;line-height:1.5;color:var(--muted);margin:0;max-width:70ch}
-  .pill{display:inline-block;font-family:var(--font-mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid var(--border-strong);color:var(--green);background:var(--cream-3);margin-left:8px}
+  .pill{display:inline-block;font-family:var(--font-mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid var(--border-strong);color:var(--green);background:var(--cream-3);margin-left:8px;vertical-align:middle;white-space:nowrap}
+  .pill.live{background:var(--green);border-color:var(--green);color:var(--cream)}
+  .pill.wait{border-color:var(--terra);color:var(--terra)}
   footer{margin-top:64px;padding-top:18px;border-top:1px solid var(--border-strong);display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
   a.back{color:var(--terra);text-decoration:none;font-weight:600}
 </style>
@@ -63,13 +65,14 @@
   </div>
 
   <h1>Engagement Timeline</h1>
-  <p class="lede">Six months of technical SEO, content, and a programmatic engine. <em>Build phase is all but done</em>; next few weeks are technical build and content writing.</p>
-  <p class="term">15 May → 14 Nov 2026 · 6-month term · status as at 28 Jun</p>
+  <p class="lede">Technical SEO, content and location pages for Hellomello. <em>November put the approved SEO changes and the first Blog articles live</em>; the location pages are built and waiting on final wording before they go live.</p>
+  <p class="term">Started 15 May 2026 · paused Jul → Sep while the new site was built · status as at 2 Dec 2026</p>
 
-  <div class="bar"><i class="done"></i><i class="next"></i></div>
+  <div class="bar"><i class="done"></i><i class="now"></i><i class="next"></i></div>
   <div class="legend">
     <span><b style="background:#283718"></b> Delivered</span>
-    <span><b style="background:#B2DCD0"></b> Next few weeks (July)</span>
+    <span><b style="background:#BC6C25"></b> In progress (December)</span>
+    <span><b style="background:#B2DCD0"></b> Next (Dec → Jan)</span>
   </div>
 
   <div class="phase">
@@ -93,14 +96,50 @@
   </div>
 
   <div class="phase">
-    <p class="eyebrow"><span class="num">02</span> Next few weeks (July) · technical build + content writing</p>
+    <p class="eyebrow"><span class="num">02</span> Delivered · paused, then restarted on the new site (Jul → Oct)</p>
+    <ul class="tl">
+      <li><span class="when">Jul → Sep</span><p class="t">Paused for the new website</p><p class="d">Work paused while the new hellomello.com.au was built on a headless CMS. The new site went live on 29 Sep.</p></li>
+      <li><span class="when">6 Oct</span><p class="t">Restart and priorities</p><p class="d">Priorities for the new site agreed: fill the four Blog hubs, build the location pages, and start on AEO.</p></li>
+      <li><span class="when">12 → 13 Oct</span><p class="t">Post-launch audit and redirects</p><p class="d">Reviewed the post-launch SEO roadmap and mapped 13 old-site URLs to their new pages. All 13 now redirect in one hop.</p></li>
+      <li><span class="when">14 Oct</span><p class="t">First four hub articles <span class="pill">Approved</span></p><p class="d">Sleep, muscle and body pain, stress, and low energy and fatigue, each checked against 32 competitor articles. Approved by Rod on 19 Oct.</p></li>
+      <li><span class="when">19 Oct</span><p class="t">CTMO session: ads and tracking</p><p class="d">Session with Rod and Alex on Meta and Google Ads. Agreed order: fix tracking and attribution first, then creatives, then optimise on the cleaner data.</p></li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <p class="eyebrow"><span class="num">03</span> Delivered · November (to 2 Dec)</p>
+    <ul class="tl">
+      <li><span class="when">6 Nov</span><p class="t">Code and hosting in Hellomello's own accounts</p><p class="d">The site's GitHub repo and Railway hosting now sit in Hellomello's accounts, so approved fixes can ship directly.</p></li>
+      <li><span class="when">8 Nov</span><p class="t">Location pages: first batch and build</p><p class="d">First batch of 32 pages picked from Hellomello's own sign-up numbers: Queensland, NSW and Victoria, their main cities, the top 21 suburbs and the 5 pickup suburbs. Page template and CMS content types built, with clean addresses such as /locations/queensland/caboolture/.</p></li>
+      <li><span class="when">8 Nov</span><p class="t">Ten more Blog articles drafted <span class="pill wait">With Rod</span></p><p class="d">Period pain, headaches and migraine, inflammation and diet, nausea, perimenopause and menopause, how a telehealth consultation works, lower back pain, burnout, breathing exercises for stress, and menopause and sleep. Shared in the Blog drafts folder for review.</p></li>
+      <li><span class="when">9 Nov</span><p class="t">Blog live <span class="pill live">8 articles</span></p><p class="d">The four hub articles went live with feature images, FAQs, references and full schema, alongside four earlier posts. Every article's title, description, images and links were checked before publishing.</p></li>
+      <li><span class="when">11 Nov</span><p class="t">Location page content loaded</p><p class="d">All 32 location pages loaded into the CMS as drafts, each linked to its state or city and to nearby areas.</p></li>
+      <li><span class="when">15 Nov</span><p class="t">Full technical SEO check of the new site</p><p class="d">Every live page re-checked. The findings went into one to-do tracker, and the Technical SEO page in this workspace was updated for the new site.</p></li>
+      <li><span class="when">15 Nov</span><p class="t">Page titles and descriptions rewritten <span class="pill">Approved</span></p><p class="d">37 pages reviewed and 28 rewritten, using Search Console and competitor data. Approved by Rod on 17 Nov.</p></li>
+      <li><span class="when">20 Nov</span><p class="t">Approved website changes live <span class="pill live">Live</span></p><p class="d">Rod's 18 Nov approvals went live: new page titles and descriptions, 14 more old-site redirects, Journal renamed Blog across the site, a new share image and icons, category page headings and sitemap, fixed menu and terms links, the company name and typo fixes.</p></li>
+      <li><span class="when">25 Nov</span><p class="t">Location pages in Rod's new layout <span class="pill wait">Staging</span></p><p class="d">Rod's revised design, restyled by Zac to match the main site, built and running on the staging site with Rod's wording. The Queensland page matches Rod's version line for line.</p></li>
+      <li><span class="when">2 Dec</span><p class="t">Rod's Blog feedback <span class="pill live">Live</span></p><p class="d">X logo on the share buttons, shorter and lighter intros on the four hub articles, citation numbers that jump to their reference, no sideways scrolling on phones, and the "Reviewed by" line removed while the reviewer decision is on hold.</p></li>
+      <li><span class="when">2 Dec</span><p class="t">Place names stand out on location pages <span class="pill wait">Staging</span></p><p class="d">Zac's colour change: the state, city or suburb name is now highlighted in the page headings.</p></li>
+      <li><span class="when">2 Dec</span><p class="t">Answers for the monthly meeting</p><p class="d">Answers to Rod's seven location page questions: keywords, Google Ads, pricing, editable copy, buttons and pickup.</p></li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <p class="eyebrow"><span class="num">04</span> In progress · December</p>
+    <ul class="tl now">
+      <li><span class="when">December</span><p class="t">Location pages go live</p><p class="d">Final city and suburb wording, two or three local sentences per page, pickup pharmacy details and the delivery cut-off. Then the first 32 pages and a /locations/ hub page go live on hellomello.com.au.</p></li>
+      <li><span class="when">December</span><p class="t">Publish the Blog drafts</p><p class="d">Publish each of the ten drafts once Rod approves it.</p></li>
+      <li><span class="when">December</span><p class="t">Remaining technical fixes</p><p class="d">www to non-www redirect, structured data, a Search Console domain property, llms.txt and security headers. Progress is tracked on the Technical SEO page.</p></li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <p class="eyebrow"><span class="num">05</span> Next · December → January</p>
     <ul class="tl next">
-      <li><span class="when">July</span><p class="t">Build the location pages</p><p class="d">Wire the top 20 suburbs into the template, set clean URLs, internal links, schema, and the pillar page. Delivery vs pickup split.</p></li>
-      <li><span class="when">July</span><p class="t">Write location content</p><p class="d">Write approved per-suburb copy and localised FAQs, then index the batch.</p></li>
-      <li><span class="when">July</span><p class="t">Apply technical changes sitewide</p><p class="d">Roll out the remaining technical SEO changes across all current live pages.</p></li>
-      <li><span class="when">July</span><p class="t">Build the Journal hub</p><p class="d">Build the Journal hub and article pages from the prototype, with topic sorting, internal links, and schema.</p></li>
-      <li><span class="when">July</span><p class="t">Write approved content</p><p class="d">Write the 10 approved educational articles, each within TGA boundaries and linking back to the Journal hub.</p></li>
-      <li><span class="when">July</span><p class="t">CTMO advisory meetings</p><p class="d">Strategic sessions across performance marketing, digital transformation, and CTMO guidance from the bundled advisory package.</p></li>
+      <li><span class="when">Dec → Jan</span><p class="t">AEO baseline</p><p class="d">Check how Hellomello shows up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, then act on the gaps.</p></li>
+      <li><span class="when">Dec → Jan</span><p class="t">Monthly SEO review</p><p class="d">Search Console and GA4 review of the new site's first full months, with what to do next.</p></li>
+      <li><span class="when">Jan</span><p class="t">Location pages, batch 2</p><p class="d">The next suburbs from the sign-up data, once batch 1 has a few weeks of results.</p></li>
+      <li><span class="when">Dec → Jan</span><p class="t">Tracking and attribution</p><p class="d">CTMO follow-up with Alex: check lead events against CRM numbers, then a plan to fix tracking.</p></li>
     </ul>
   </div>
 
